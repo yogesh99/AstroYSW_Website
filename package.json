@@ -1,0 +1,14 @@
+{
+  "name": "astroysw",
+  "private": true,
+  "packageManager": "pnpm@8.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "dependencies": {
+    "framer-motion": "^12.33.0",
+    "lucide-react": "^0.563.0",
+    "zustand": "^5.0.11"
+  }
+}
